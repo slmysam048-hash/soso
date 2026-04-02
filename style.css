@@ -1,0 +1,689 @@
+* { 
+    margin: 0; 
+    padding: 0; 
+    box-sizing: border-box;
+}
+
+ 
+html { 
+    scroll-behavior: smooth; 
+} 
+body { 
+    font-family: "Quicksand", sans-serif; 
+} 
+a { 
+text-decoration: none; 
+color: #fff; 
+} 
+ul { 
+list-style: none; 
+} 
+.container { 
+max-width: 1100px; 
+margin: auto; 
+}
+header { 
+    height: 100vh;
+     background-image:url(dowenlod.jpg);
+       height: 100vh;
+    background-size: cover;
+    position: relative; 
+    background-repeat: no-repeat;
+    width: 100%;
+} 
+header::before { 
+    content: ""; 
+    width: 100%; 
+    height: 100%; 
+    position: absolute; 
+    top: 0; 
+    left: 0; 
+    background: rgba(48, 44, 44, 0.6); 
+} 
+header *{ 
+    z-index: 10;
+   
+    
+}
+
+
+#navbar { 
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center; 
+    height: 100px; 
+    width: 100%; 
+} 
+#navbar img { 
+    width: 80px; 
+    margin-left: 100px; 
+} 
+nav ul { 
+    display: flex; 
+    margin-right: 100px; 
+} 
+nav ul li a { 
+    padding: 15px 20px; 
+    font-weight: 600; 
+} 
+nav ul li a:hover { 
+    border-bottom: 2px solid #e4b95b; 
+}
+
+
+
+
+header .content { 
+    display: flex; 
+    flex-direction: column; 
+    align-items: center; 
+    justify-content: center; 
+    height: 75%; 
+     
+} 
+header .content h1 { 
+    font-size: 40px; 
+    color: #fff; 
+} 
+header .content p { 
+    color: #fff; 
+    margin: 20px 0 40px; 
+} 
+.btn { 
+    display: inline-block; 
+    padding: 15px 30px; 
+    border: none; 
+    border-radius: 15px; 
+    cursor: pointer; 
+} 
+.btn-primary { 
+    border: 1px solid #fff; 
+} 
+.btn-primary:hover { 
+    background: #e4b95b; 
+} 
+.primary-text { 
+    color:#e4b95b;
+}
+
+
+
+#about { 
+
+    background: #f4f4f4; 
+    display: flex; 
+    justify-content: center; 
+    align-items: center; 
+    padding: 5rem 0; 
+} 
+#about .title { 
+    text-align: center; 
+    margin-bottom: 4rem; 
+} 
+#about h2 { 
+    font-size: 40px; 
+    margin-bottom: 20px; 
+    color: #383848; 
+} 
+#about .title p { 
+    font-weight: 600; 
+    font-size: 14px; 
+    color: #9a9a9a; 
+} 
+#about .about-content { 
+    display: flex; 
+    justify-content: space-between; 
+} 
+#about .about-content p { 
+    margin-right: 7rem; 
+line-height: 1.6; 
+color: #9a9a9a; 
+font-weight: 500; 
+} 
+#about img { 
+max-width: 450px; 
+} 
+#about .about-content a { 
+margin-top: 2rem; 
+} 
+
+.btn-secondary, 
+.btn-third:hover { 
+background: #383848; 
+} 
+.btn-primary:hover, 
+.btn-secondary:hover, 
+.btn-third { 
+background: #e4b95b; 
+}
+
+
+
+
+#offers { 
+    padding: 5rem 0; 
+    background: url(salma.jpg) center center/cover
+    
+    fixed; 
+    display: flex; 
+    flex-direction: column; 
+    justify-content: center; 
+}
+    
+
+
+#about .title, 
+#offers .title { 
+    text-align: center; 
+    margin-bottom: 4rem; 
+} 
+#about h2, 
+#offers h2 { 
+    font-size: 40px; 
+    margin-bottom: 20px; 
+} 
+#offers h2 { 
+    color: #e4b95b; 
+} 
+#offers .title p { 
+    color: #fff; 
+    font-weight: 500; 
+} 
+#offers .offers-items { 
+    display: flex; 
+    justify-content: space-around; 
+    align-items: center; 
+    text-align: center; 
+} 
+#offers .offers-items img { 
+    width: 200px; 
+} 
+
+.offers-items img{
+    width: 100px;
+     justify-content: center; 
+     border-radius: 50%;
+    
+}
+#offers .offers-items h3 { 
+    font-size: 25px; 
+color: #fff; 
+margin: 15px 0; 
+} 
+#offers .offers-items p { 
+color: #fff; 
+font-size: 14px; 
+padding: 0 20px; 
+font-weight: 300; 
+margin-bottom: 15px; 
+} 
+#offers .offers-items span { 
+font-weight: 600; 
+font-size: 18px; 
+margin-left: 5px; 
+} 
+
+
+
+
+
+
+html body{
+  height:100%;
+  margin:0;
+  font-family: 'Montserrat', system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  background:linear-gradient(180deg,var(--bg),#efefef 70%);
+  color:var(--title);
+}
+
+
+.menu-page{
+  max-width:var(--container-width);
+  margin:40px auto;
+  background:var(--card);
+  padding:48px 64px;
+  border-radius:8px;
+  box-shadow:0 8px 30px rgba(20,20,40,0.08);
+}
+
+
+.menu-header{
+  text-align:center;
+  margin-bottom:28px;
+}
+.menu-header h1{
+  margin:0;
+  font-size:30px;
+  font-weight:700;
+  letter-spacing:0.2px;
+}
+.menu-header .subtitle{
+  margin:8px 0 0;
+  color:var(--muted);
+  font-size:13px;
+}
+
+
+.btn{
+    width: 150px;
+    text-align: center;
+    align-items: center;
+}
+
+.salma h1 {
+  text-align: center;
+  font-family: Arial, Helvetica, sans-serif;
+
+}
+.salma p{
+    text-align: center;
+}
+
+
+.menu-content{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:28px 40px;
+  margin-top:26px;
+}
+.menu-item img{
+    width: 100px;
+    border-radius: 50%;
+}
+
+.menu-col{
+  display:flex;
+  flex-direction:column;
+  gap:18px;
+}
+
+
+.menu-item{
+  display:flex;
+  align-items:flex-start;
+  gap:16px;
+  position:relative;
+  padding-right:16px; 
+}
+
+
+.thumb{
+  width:56px;
+  height:56px;
+  border-radius:50%;
+  flex-shrink:0;
+  background-size:cover;
+  background-position:center;
+  background-color:#f0e7e0; 
+  box-shadow:0 4px 10px rgba(0,0,0,0.06);
+}
+
+
+.item-info{
+  flex:1;
+}
+.item-title{
+  margin:0;
+  font-size:13px;
+  font-weight:700;
+  letter-spacing:0.4px;
+}
+.item-desc{
+  margin:6px 0 0;
+  font-size:12px;
+  color:var(--muted);
+  line-height:1.2;
+}
+
+
+.price{
+  font-weight:700;
+  color:var(--accent);
+  font-size:13px;
+  white-space:nowrap;
+  margin-left:12px;
+}
+
+
+.cta-wrap{
+  display:flex;
+  justify-content:center;
+  margin-top:26px;
+}
+.cta-btn{
+  display:inline-block;
+  background:var(--accent);
+  color:#fff;
+  padding:12px 26px;
+  border-radius:24px;
+  text-decoration:none;
+  font-weight:600;
+  letter-spacing:0.3px;
+  box-shadow:0 6px 18px rgba(215,184,106,0.18);
+}
+
+
+@media (max-width:900px){
+  .menu-page{ padding:28px 20px; margin:20px; }
+  .menu-content{ grid-template-columns:1fr; }
+  .thumb{ width:48px; height:48px; }
+  .price{ font-size:12px; }
+}
+
+
+
+#daytime { 
+    background: url("WhatsApp Image 2025-10-18 at 22.57.49_b59d642d.jpg") center center/cover 
+fixed no-repeat; 
+    color: #fff; 
+    text-align: center; 
+} 
+#daytime .daytime-items { 
+    display: flex; 
+    justify-content: space-evenly; 
+    align-items: center; 
+    height: 40vh; 
+} 
+#daytime .daytime-items h3 { 
+    font-size: 32px; 
+    margin: 20px 0 10px; 
+} 
+#daytime .daytime-items p { 
+    font-weight: 500; 
+} 
+
+
+
+
+.soso { 
+   background: url(salma.jpg) center center/cover;
+    padding: 8rem 0 6rem;  
+} 
+
+
+
+.soso h2 { 
+    font-size: 40px; 
+    color: #ffffff; 
+    text-align: center; 
+    justify-content: center;
+    margin-bottom: 50px; 
+} 
+
+
+#gallery .gallery img { 
+    display: flex; 
+    justify-content: space-evenly; 
+    align-items: center; 
+    flex-wrap: wrap; 
+    text-align: center;
+} 
+
+.img-gallery img { 
+    margin: 50px; 
+    width: 200px; 
+    height: 200px;
+}
+
+
+.img-gallery img{
+    width: 300px;
+    height: 300px;
+}
+
+
+
+
+
+#contact { 
+background: #f4f2ed; 
+padding: 5rem 0; 
+} 
+#contact .container { 
+max-width: 900px; 
+} 
+#contact .contact-content { 
+    display: flex; 
+    justify-content: space-evenly; 
+    align-items: center; 
+} 
+#contact .contact-info { 
+    width: 50%; 
+} 
+form { 
+    width: 50%; 
+}
+
+
+
+form input, 
+textarea { 
+display: block; 
+width: 100%; 
+padding: 20px 15px; 
+margin: 20px 0; 
+border: none; 
+background-color: #e3e2dd; 
+} 
+form input:focus, 
+textarea:focus { 
+outline: none; 
+} 
+form button { 
+color: #fff; 
+}
+
+
+
+#footer { 
+    background-color: #383848; 
+    text-align: center; 
+    color: #fff; 
+    padding: 15px 0; 
+    font-size: 14px; 
+} 
+
+
+
+
+.menu-container{
+
+    max-width: 1200px;
+    margin: 0 auto;
+    background-color: white;
+    padding: 40px;
+    border-radius: 15px;
+
+}
+
+
+.header{
+    text-align: center;
+    margin-bottom: 40px;
+    position: relative;
+}
+
+
+
+h1{
+    font-size: 42px;
+    font-weight: 300;
+    margin-bottom: 15px;
+    letter-spacing: 2px;
+    
+}
+
+
+.menu-columns{
+    display: flex;
+    margin: 20px;
+}
+
+
+.menu-item{
+    margin-bottom: 35px ;
+    padding-bottom: 20px;
+    border-bottom:1px dotted rgb(192, 187, 187);
+
+    display: flex;
+    margin: 40px;
+    transition: transform 0.3s ease;
+}
+
+
+
+.item-image{
+    width: 120px;
+    height: 120px;
+    border-radius: 10px;
+    
+}
+
+
+.item-image img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+    flex-wrap: wrap;
+}
+
+
+
+.item-content{
+    flex:1;
+    
+}
+
+.item-header{
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 8px;
+    
+
+}
+
+
+.item-name{
+    font-weight: bold;
+    font-size: 20px;
+    color: #2c3e50;
+
+
+
+}
+
+
+
+.item-price{
+    font-weight: bold;
+    font-size: 20px;
+    color: red;
+    margin-left: 15px;
+    
+
+}
+
+
+.item-description{
+    font-size: 15px;
+    color: #7f8c8d;
+    margin-top: 8px ;
+
+}
+
+
+
+.explore-bth{
+    display:flex ;
+}
+
+
+
+*{
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+.contact-area{
+  background:#f8f6f2;
+  padding:80px 0;
+}
+
+.contact-container{
+  width:80%;
+  margin:auto;
+  display:flex;
+  justify-content:space-between;
+  gap:60px;
+}
+
+
+.contact-info{
+  width:40%;
+}
+
+.contact-info h3{
+  font-size:22px;
+  letter-spacing:2px;
+  margin-bottom:15px;
+}
+
+.contact-info p{
+  color:#777;
+  margin-bottom:10px;
+}
+
+.social-icons{
+  margin-top:15px;
+}
+
+.social-icons span{
+  width:40px;
+  height:40px;
+  background:#222;
+  color:#fff;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  border-radius:50%;
+  margin-right:10px;
+  font-weight:bold;
+  cursor:pointer;
+}
+
+.contact-form{
+  width:55%;
+}
+
+.contact-form input,
+.contact-form textarea{
+  width:100%;
+  background:#e5e5e5;
+  border:none;
+  padding:15px;
+  margin-bottom:20px;
+  font-size:14px;
+}
+
+.contact-form textarea{
+  height:140px;
+  resize:none;
+}
+
+.contact-form button{
+  background:#f2b94b;
+  color:white;
+  border:none;
+  padding:14px 35px;
+  border-radius:25px;
+  font-size:14px;
+  cursor:pointer;
+  
+}
+
+.contact-form button:hover{
+  background:#000;
+  transition:0.3s;
+}
